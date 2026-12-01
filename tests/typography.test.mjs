@@ -21,8 +21,8 @@ test('CSS usa apenas os sete tokens e preserva campo com 16px',()=>{
  assert.match(css,/\.token-preview \.stats strong\{[^}]*font-size:var\(--fonte-titulo\)/);
 });
 test('novos CSS e caches versionados offline',()=>{
- assert.match(html,/typography\.css\?v=031/);
- assert.match(html,/v0\.1\.21/);
- assert.match(sw,/typography\.css\?v=031/);
- assert.match(sw,/projoteca-visualizador-v031/);
+ assert.match(html,/typography\.css\?v=032/);
+ assert.match(html,/v0\.2\.0/);
+ assert.match(sw,/typography\.css\?v=032/);
+ assert.match(sw,/projoteca-visualizador-v032/);
 });

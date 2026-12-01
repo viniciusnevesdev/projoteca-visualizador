@@ -21,7 +21,7 @@ test('Alturas pintadas e area de toque separadas',()=>{
  assert.doesNotMatch(css,/min-height:44px/);
 });
 test('Cache e HTML atualizados sem modificar tokens cromaticos',()=>{
- assert.match(html,/v0\.1\.21/);
- assert.match(sw,/projoteca-visualizador-v031/);
- assert.match(html,/spacing\.css\?v=031/);
+ assert.match(html,/v0\.2\.0/);
+ assert.match(sw,/projoteca-visualizador-v032/);
+ assert.match(html,/spacing\.css\?v=032/);
 });
